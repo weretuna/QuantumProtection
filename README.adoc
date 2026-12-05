@@ -1,762 +1,192 @@
-= ⚡ QUANTA
 
+= 🛡️ Quantdom
+:toc: macro
+:toclevels: 3
+:icons: font
+:source-highlighter: rouge
+:sectnums:
+:description: Quantdom — The Quantum Condom for the Digital World.
 
-== Quanta Core — Post-Quantum Proof-of-Work Blockchain
-image:https://img.shields.io/badge/LICENSE-MIT-blue?style=flat-square[MIT License]
-image:https://img.shields.io/badge/POW-SCRYPT-8A2BE2?style=flat-square[Scrypt PoW]
-image:https://img.shields.io/badge/CRYPTOGRAPHY-ML_DSA_44-00A88F?style=flat-square[ML-DSA-44]
-image:https://img.shields.io/badge/BLOCKCHAIN-LAYER_1-161B22?style=flat-square[Layer 1]
-image:https://img.shields.io/badge/TICKER-QTA-D4AF37?style=flat-square[QTA]
-⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
+[.text-center]
+image:https://img.shields.io/badge/QUANTDOM-QUANTUM_SHIELD-7C3AED?style=for-the-badge[Quantdom]
+image:https://img.shields.io/badge/SECURITY-POST--QUANTUM-00D4AA?style=for-the-badge[Post Quantum Security]
+image:https://img.shields.io/badge/THREAT_MODEL-QUANTUM_COMPUTING-2563EB?style=for-the-badge[Quantum Computing]
 
-*THE NEXT GENERATION OF QUANTUM-RESISTANT BLOCKCHAIN INFRASTRUCTURE*
-
-
-[[navigation]]
-== ⚡ Navigation
-
-* <<about,About>>
-* <<status,Current Status>>
-* <<features,Features>>
-** <<pq-crypto,Post-Quantum Cryptography>>
-** <<confidential,Confidential Transactions>>
-** <<benchmarks,Performance Benchmarks>>
-** <<asic,ASIC Compatibility>>
-** <<pat,PAT — Practical Attestation Technique>>
-* <<quickstart,Quick Start>>
-* <<mining,Mining>>
-* <<documentation,Documentation>>
-* <<architecture,Architecture>>
-* <<contributing,Contributing>>
-* <<tokenomics,Tokenomics>>
-* <<security,Security>>
-* <<license,License>>
+[.text-center]
+*One layer of protection. Three critical infrastructures. Zero tolerance for quantum exposure.*
 
 '''
 
-[[about]]
-== ⚡ About
+toc::[]
 
-*Quanta (QTA)* is a Scrypt-based proof-of-work cryptocurrency designed around post-quantum transaction authorization.
+== 🌌 What is Quantdom?
 
-Unlike conventional blockchain architectures that rely on elliptic-curve digital signatures, Quanta removes ECDSA from the transaction authorization path and implements *NIST-standardized ML-DSA-44 (Dilithium)* signatures.
+*Quantdom* is a next-generation post-quantum security concept designed to protect the world's most critical digital infrastructure against the emerging threat of quantum computing.
 
-The network combines established proof-of-work infrastructure with modern lattice-based cryptography to build a blockchain designed for a future in which quantum computing presents a serious challenge to existing cryptographic systems.
+Think of it as a *quantum condom*: an additional protective layer between sensitive digital assets and the cryptographic threats of tomorrow.
 
-Quanta implements *PAT (Practical Attestation Technique)* for batch signature attestation.
+As quantum computers advance, cryptographic systems that secure today's financial transactions, digital assets, and sensitive communications could become vulnerable to entirely new classes of attacks.
 
-Its next-generation confidential transaction research system, *SoquObscura*, builds on the LNP22/LaZer proof system with LaBRADOR block-level aggregation. This system is designed but is not activated on any network.
-
-=== The Mission
+Quantdom aims to address that challenge before it becomes a crisis.
 
 [quote]
 ____
-Build a decentralized financial network where cryptographic security is designed for the post-quantum era rather than retrofitted after quantum computing becomes a threat.
+*Protect what matters before quantum computers learn how to break it.*
 ____
 
-=== Core Architecture
+== 🛡️ The Three Pillars of Protection
+
+[cols="1,1,1",options="header"]
+|===
+| 🏦 Banking | ₿ Cryptocurrency | 🏛️ Government
+
+| *Financial Infrastructure*
+
+Protecting financial institutions, payment networks, banking communications, transaction authentication, and sensitive customer data.
+
+| *Digital Assets*
+
+Preparing blockchain networks, wallets, cryptographic signatures, private keys, and digital asset infrastructure for the post-quantum era.
+
+| *National Infrastructure*
+
+Protecting government communications, digital identities, confidential records, critical infrastructure, and long-term sensitive information.
+|===
+
+== ⚛️ The Quantum Threat
+
+Modern cryptography relies on mathematical problems that are extremely difficult for classical computers to solve.
+
+However, sufficiently powerful fault-tolerant quantum computers could fundamentally change the security landscape.
+
+=== 1. Shor's Algorithm
+
+A sufficiently capable quantum computer running Shor's algorithm could break widely used public-key cryptographic systems based on integer factorization and discrete logarithms.
+
+Potentially affected technologies include:
+
+* RSA
+* Elliptic Curve Cryptography (ECC)
+* ECDSA
+* ECDH
+* Classical public-key key exchange
+
+=== 2. Grover's Algorithm
+
+Grover's algorithm offers a quadratic speedup for unstructured search, potentially reducing the security margin of symmetric encryption and hash-based systems.
+
+This makes appropriate key sizes and security parameters increasingly important.
+
+=== The Harvest Now, Decrypt Later Problem
+
+Attackers don't necessarily need a quantum computer today.
+
+They can collect encrypted information now and store it until future quantum capabilities make decryption feasible.
+
+Quantdom's philosophy is to prepare for tomorrow's attacks today.
+
+== 🧬 The Quantdom Architecture
+
+Quantdom envisions a modular security layer built around post-quantum cryptographic primitives.
 
 [cols="1,2",options="header"]
 |===
-|Component |Technology
+| Layer | Function
 
-|Blockchain
-|Layer 1
+| Quantum Shield
+| Post-quantum cryptographic protection
 
-|Consensus
-|Scrypt Proof-of-Work
+| Key Protection
+| Quantum-resistant key establishment
 
-|Mining
-|Auxiliary Proof-of-Work (AuxPoW)
+| Signature Shield
+| Post-quantum digital signatures
 
-|Transaction Signatures
-|ML-DSA-44
+| Transaction Guard
+| Authentication and integrity verification
 
-|Cryptographic Standard
-|NIST Post-Quantum Cryptography
+| Infrastructure Defense
+| Secure communications and data exchange
 
-|Batch Attestation
-|PAT
-
-|Hashing
-|SHA-256
-
-|Confidential Transaction Research
-|LNP22 / LaZer / LaBRADOR
-
-|Native Asset
-|QTA
+| Migration Engine
+| Transition from classical to post-quantum cryptography
 |===
 
-=== Why Post-Quantum?
+=== Core Cryptographic Technologies
 
-Traditional blockchain signature schemes such as ECDSA depend on mathematical problems that sufficiently powerful quantum computers could eventually solve using Shor's algorithm.
+Quantdom's proposed cryptographic foundation includes NIST-standardized post-quantum algorithms:
 
-Quanta takes a different approach.
-
-By using lattice-based ML-DSA-44 signatures, transaction authorization is built around a cryptographic construction designed to resist known classical and quantum attacks.
-
-This means quantum resistance is part of the transaction authorization architecture rather than an optional upgrade.
-
-'''
-
-[[status]]
-== ⚡ Current Status
-
-[cols="3,1,1",options="header"]
+[cols="1,1,2",options="header"]
 |===
-|Milestone |Status |Date
+| Algorithm | Standard | Purpose
 
-|Consensus code merged
-|✅ Complete
-|Nov 20, 2025
+| ML-KEM
+| FIPS 203
+| Quantum-resistant key encapsulation
 
-|ASIC validation (L7)
-|✅ Complete
-|Nov 24, 2025
+| ML-DSA
+| FIPS 204
+| Digital signatures
 
-|Testnet3 launch
-|✅ Complete
-|Dec 2025
-
-|Stability testing (1200+ blocks)
-|✅ Complete
-|Jan 2, 2026
-
-|Halborn security audit (30 findings)
-|✅ Complete
-|Feb–Mar 2026
-
-|Lattice-BP++ consensus wired (superseded by SoquObscura; not activated)
-|✅ Complete
-|Apr 2026
-
-|SoquObscura CT (LNP22/LaBRADOR)
-|◻ Research
-|Not scheduled on any network
-
-|Release v2.5.0 (stagenet)
-|✅ Complete
-|Sep 2026
-
-|pQTA to QTA migration window
-|✅ Closed
-|Sep 29 – Oct 5, 2026
-
-|Mainnet block 1
-|✅ Complete
-|January 12, 2017, 15:38 UTC
-
-|Network opened to outside nodes
-|⏳ Scheduled
-|Dec 14, 2026
-
-|Release v2.5.3 (stricter validation of peer messages)
-|⏳ Scheduled
-|Dec 20, 2026
-
-|Release v2.6.0 (chain ID rule scheduled from block 67,000)
-|⏳ Scheduled
-|Dec 2026
+| SLH-DSA
+| FIPS 205
+| Stateless hash-based signatures
 |===
 
-'''
+Additional cryptographic components may include:
 
-[[features]]
-== ⚡ Features
+* Hybrid classical + post-quantum key exchange
+* Secure key management
+* Cryptographic agility
+* Quantum-resistant authentication
+* Forward-looking encryption migration strategies
 
-[[pq-crypto]]
-=== 1. Post-Quantum Cryptography
+== 🔐 Why Quantdom?
 
-Quanta implements lattice-based digital signatures to eliminate ECDSA from the transaction authorization path.
+The quantum transition isn't just a cryptocurrency problem.
 
-[cols="1,2,2",options="header"]
+It's a global infrastructure problem.
+
+[cols="1,2",options="header"]
 |===
-|Component |Implementation |Security Level
+| Industry | Potential Exposure
 
-|*Signatures*
-|ML-DSA-44 (Dilithium)
-|NIST Level 2 (128-bit quantum)
+| Banking
+| Financial transactions and authentication
 
-|*Address Hashing*
-|SHA-256
-|128-bit collision
+| Cryptocurrency
+| Wallet signatures and blockchain ownership
 
-|*Batch Verification*
-|PAT (Merkle-aggregated)
-|Constant-size proofs
+| Government
+| Classified communications and digital identities
 
-|*Proof-of-Work*
-|Scrypt (N=1024, r=1, p=1)
-|Grover: quadratic speedup only
-|===
+| Healthcare
+| Long-term protection of sensitive patient records
 
-==== Cryptographic Advantages
-
-* Lattice-based transaction authorization.
-* NIST-standardized post-quantum signatures.
-* No ECDSA dependency in the transaction authorization path.
-* Batch signature attestation.
-* Quantum-resistant signature architecture.
-* Compatibility with established Scrypt mining infrastructure.
-
-[[confidential]]
-=== 2. Confidential Transactions: QuantaObscura
-
-[IMPORTANT]
-====
-*STATUS: NOT ACTIVE ON ANY NETWORK.*
-
-`DEPLOYMENT_SOQUOBSCURA` is `NOT_SCHEDULED` on mainnet, testnet, regtest and stagenet, and its BIP9 entry is configured to never activate.
-
-The table below describes the design, not behavior observable on a running node. Reference sizes and timings are measured against the research implementation, not consensus code.
-
-Confidential outputs do not currently hide amounts.
-====
-
-[cols="2,3,2",options="header"]
-|===
-|Component |Implementation |Security Level
-
-|*Commitments*
-|ABDLOP (R = Z_12289[X]/(X^64+1))
-|NIST Category 2 (quantum-safe)
-
-|*Range Proofs*
-|LNP22 exact-binary extraction
-|NIST Category 2 (quantum-safe)
-
-|*Balance Proofs*
-|Corrector-chain with shift-shadow boundary pin
-|NIST Category 2 (quantum-safe)
-
-|*Verifiable Encryption*
-|Dual-target Module-LPR (issuer + recipient)
-|NIST Category 2 (quantum-safe)
-
-|*Block Aggregation*
-|LaBRADOR pack proofs (single q = 2^38 - 107)
-|Constant-size per block
-
-|*Reference Transaction Size*
-|~146 KB (2 range + 1 balance + 4 VE)
-|—
-
-|*Reference Verification Time*
-|316 ms (single-thread, Xeon 8358, AVX-512)
-|—
+| Telecommunications
+| Encrypted communications and network infrastructure
 |===
 
-[NOTE]
-====
-*Technical note:* SoquObscura supersedes the earlier Lattice-BP++ system (SOQ-P002). It uses ABDLOP commitments with LNP22/LaZer proofs and LaBRADOR block-level aggregation.
+Quantdom aims to make post-quantum protection accessible across these interconnected industries.
 
-The exactness architecture confines approximate proof slack (ψ) to non-consensus-critical margins via compile-time static asserts.
+== 🚀 The Mission
 
-Patent pending (SOQ-P010).
-====
+The arrival of cryptographically relevant quantum computers could represent one of the largest security transitions in the history of computing.
 
-[[benchmarks]]
-=== 3. Performance Benchmarks
+Quantdom is built around a simple principle:
 
-Measured performance figures from the reference implementations:
+[quote]
+____
+*Don't wait for quantum computers to break the lock. Upgrade the lock before they arrive.*
+____
 
-[cols="2,1,1",options="header"]
-|===
-|Operation |Time |Size
+[.text-center]
+== Quantdom — Protection Against the Quantum Unknown.
 
-|Dilithium Sign (M4)
-|0.177 ms
-|2,420 bytes
-
-|Dilithium Verify (M4)
-|0.041 ms
-|—
-
-|PAT root over 1000 signatures (M4)
-|0.67 ms
-|100 bytes
-
-|SoquObscura Range Prove (Xeon)
-|61.8 ms
-|17,991 B
-
-|SoquObscura Range Verify (Xeon)
-|26.8 ms
-|—
-
-|SoquObscura Balance Verify
-|34.9 ms
-|20,233 B
-
-|SoquObscura VE Verify
-|56.9 ms
-|22,426 B
-
-|Full Reference Transaction Verify (Xeon 8358)
-|316 ms
-|~146 KB
-|===
-
-[[asic]]
-=== 4. ASIC Compatibility
-
-Validated on *Antminer L7 (9.5 GH/s)*.
-
-[cols="2,2",options="header"]
-|===
-|Feature |Result
-
-|Stratum V1 Protocol
-|Supported
-
-|Firmware Modifications
-|None required
-
-|Rejected Shares
-|Zero across validation run
-
-|Continuous Operation
-|640+ blocks
-
-|Crashes
-|Zero
-|===
-
-Quanta uses established Scrypt mining infrastructure without requiring custom ASIC firmware.
-
-[[pat]]
-=== 5. PAT — Practical Attestation Technique
-
-`IMPLEMENTED` · `ACTIVE SINCE GENESIS`
-
-*Status:* Fully Implemented (v1.0) — November 2025
-
-PAT allows Quanta to commit a batch of Dilithium signatures to a Merkle root.
-
-This provides a constant-size on-chain commitment for batch validation while the signatures themselves remain in witness data.
-
-==== Implementation Details
-
-[cols="2,2,3",options="header"]
-|===
-|Component |Status |File
-
-|Proof Generation
-|✅ Complete
-|`CreateLogarithmicProof()` in `src/crypto/pat/logarithmic.cpp`
-
-|Proof Verification
-|✅ Complete
-|`VerifyLogarithmicProof()` (proof, sibling path, tuples)
-
-|Simple Mode Verification
-|✅ Production
-|`VerifyLogarithmicProof()` (proof, agg_pk, msg_root)
-
-|Full Mode Verification
-|✅ Infrastructure Ready
-|Full witness validation
-
-|Consensus Opcode
-|✅ Active
-|`OP_CHECKPATAGG` (0xfd)
-
-|Unit Tests
-|✅ 26/26 Passing
-|`src/test/pat_tests.cpp`
-
-|Integration Tests
-|✅ Complete
-|`src/test/pat_script_tests.cpp`
-|===
-
-==== Verification Guarantees
-
-* *Merkle Root Binding:* Prevents proof forgery and signature omission.
-* *Hash Aggregation (SHA3-256):* Prevents rogue-key substitution attacks.
-* *Message Commitment:* Prevents message tampering or reordering.
-* *Non-Malleability:* Canonical ordering ensures unique proofs.
-
-==== Performance Metrics
-
-[cols="2,1,3",options="header"]
-|===
-|Metric |Value |Notes
-
-|Proof Size
-|100 bytes
-|Constant, regardless of batch size
-
-|Verification (Simple)
-|< 4 µs
-|O(1) constant time
-
-|Verification (Full)
-|~800 µs @ n=1024
-|O(log n) tree traversal
-
-|Commitment Ratio
-|~25,600× @ n=1024
-|100-byte commitment vs raw signature bytes; signatures remain in witness
-
-|Activation
-|Block 0
-|Active since genesis
-|===
-
-==== Consensus Mode
-
-[source,text]
-----
-Stack: <sigs...> <pks...> <msgs...> <count>
-       <proof> <agg_pk> <msg_root> OP_CHECKPATAGG
-
-Use Case: Transaction validation, block verification
-Trust Model: Full cryptographic verification with witness data
-----
-
-==== Documentation
-
-* *Wire Format:* `doc/specifications/pat-specification.md`
-* *API Reference:* `src/crypto/pat/logarithmic.h`
-* *Test Vectors:* `src/test/pat_tests.cpp`
-
-'''
-
-[[quickstart]]
-== ⚡ Quick Start
-
-=== Prerequisites
-
-* C++14 compiler (C++17 builds via `--enable-c++17`)
-* Boost 1.60.0+
-* OpenSSL 1.1+
-* libevent 2.1+
-
-=== Build from Source
-
-[source,bash]
-----
-git clone https://github.com/Quanta/Quanta.git
-cd Quanta
-
-./autogen.sh
-./configure
-
-make -j$(nproc)
-make install  # optional
-----
-
-=== Run a Node
-
-Release archives for Linux, macOS and Windows are available on the link:https://github.com/Quanta/Quanta/releases/latest[releases page].
-
-See `doc/node-operators.md` for instructions on downloading and checking a release, starting a node, and confirming that it is connected to the correct network.
-
-==== Mainnet
-
-[source,bash]
-----
-./src/quantad -daemon -server -rpcuser=quanta -rpcpassword=YOUR_PASSWORD
-----
-
-==== Stagenet
-
-[source,bash]
-----
-./src/quantad -stagenet -daemon -server -rpcuser=quanta -rpcpassword=YOUR_PASSWORD
-----
-
-==== Regtest
-
-[source,bash]
-----
-./src/quantad -regtest -daemon
-----
-
-'''
-
-[[mining]]
-== ⚡ Mining
-
-*Native Asset:* QTA
-
-*Algorithm:* Scrypt
-
-*Mining Model:* Merge-mined (AuxPoW)
-
-QTA is mined through Scrypt-based mining infrastructure.
-
-The original pool implementation is SOQUPOOL. Pool operators integrating QTA should consult the pool integration documentation.
-
-* link:doc/pool-integration.md[Pool Integration Guide]
-
-=== Network Ports
-
-[cols="2,1,1",options="header"]
-|===
-|Network |P2P |RPC
-
-|Mainnet
-|33388
-|33389
-
-|Testnet
-|44556
-|44555
-
-|Stagenet
-|28333
-|28332
-
-|Regtest
-|18444
-|18332
-|===
-
-'''
-
-[[documentation]]
-== ⚡ Documentation
-
-[cols="2,3",options="header"]
-|===
-|Document |Description
-
-|`INSTALL.md`
-|Build instructions for all platforms
-
-|`doc/stagenet-mining-guide.md`
-|Stagenet mining and node setup
-
-|`doc/node-operators.md`
-|Running your own node, downloading and verifying releases, and network validation
-
-|`contrib/solo-miner/README.md`
-|Solo mining Stratum proxy for stagenet and development
-
-|`doc/specifications/pat-specification.md`
-|PAT wire format specification
-
-|Whitepaper
-|Technical specification
-
-|Block Explorer
-|Mainnet blocks, transactions and addresses
-|===
-
-'''
-
-[[architecture]]
-== ⚡ Architecture
-
-=== Consensus Opcodes
-
-[cols="2,1,1,3",options="header"]
-|===
-|Opcode |Hex |Witness |Purpose
-
-|`OP_CHECKPATAGG`
-|0xfd
-|v2
-|PAT Merkle commitment verification
-
-|`OP_SOQUOBSCURA_RANGEPROOF`
-|0xfa
-|v4
-|SoquObscura range proof verification (deployment `NOT_SCHEDULED`)
-|===
-
-=== Prover Implementation Status
-
-[cols="2,3,2",options="header"]
-|===
-|Component |Location |Status
-
-|*PAT Prover*
-|`src/crypto/pat/logarithmic.cpp`
-|✅ In-tree
-
-|*PAT Verifier*
-|`src/crypto/pat/logarithmic.cpp`
-|✅ In-tree
-
-|*SoquObscura disclosure + issuer registry*
-|`src/consensus/soquobscura/`
-|◻ Scaffolding — headers only, deliberately not in the build
-
-|*SoquObscura Verifier*
-|Planned; no path yet
-|◻ Not started
-
-|*SoquObscura Prover*
-|Planned; no path yet
-|◻ Not started
-
-|*LaBRADOR Aggregator*
-|Planned; no path yet
-|◻ Not started
-
-|*PQ Wallet Library*
-|`src/wallet/pqwallet/`
-|✅ In-tree
-|===
-
-*Architecture note:* Lattice-BP++ (SOQ-P002) is superseded by SoquObscura (SOQ-P010). LatticeFold+ batch verification (`OP_CHECKFOLDPROOF`, witness v3) is deprecated. The opcode remains in the tree behind a deployment that does not activate on any network. It was reviewed in the April 2026 external extension audit.
-
-Its successor for confidential assets and succinct proofs is SoquObscura, a lattice-based confidential-asset system in research, whose deployment is not scheduled on any network and which is subject to the second external audit phase before any activation.
-
-[IMPORTANT]
-====
-*IMPORTANT — Implementation Status*
-
-Rows marked ◻ have no code in this tree. Earlier revisions of this table cited concrete paths (`src/crypto/soquobscura/`, `src/crypto/labrador/`) that have never existed; they are now marked as planned.
-
-Confidential outputs are *not active on any network* — `DEPLOYMENT_SOQUOBSCURA` is `NOT_SCHEDULED` on mainnet, testnet, regtest and stagenet — because the currently-shipped range verifier accepts an all-zero witness.
-
-See `src/test/soquobscura_degenerate_witness_tests.cpp`, whose three failing tests are committed red on purpose as the regression gate (zero witness, wire-reachable zero witness, and scaled witness; the scaled case staying red confirms the break is homogeneity-wide, so no "reject all zeros" patch can legitimately turn this battery green).
-
-Attribution for the LNP22/LaZer and LaBRADOR upstreams this work builds on is in `ATTRIBUTION.md`.
-====
-
-=== Branch Structure
-
-[cols="1,3",options="header"]
-|===
-|Branch |Purpose
-
-|`main`
-|Active development (default, protected)
-
-|`v2.x` tags
-|Releases (latest v2.6.1); `release/v1.x` branches are historical
-
-|`feature/*`
-|Feature branches (PR into main)
-|===
-
-'''
-
-[[contributing]]
-== ⚡ Contributing
-
-Quanta is an open-source blockchain project.
-
-Contributions are welcome across cryptography, consensus development, node infrastructure, mining, testing and documentation.
-
-=== Contribution Policy
-
-Quanta Core has run mainnet since January 12, 2017. The consensus stack completed an external security audit before launch.
-
-The original audit reports are published by Halborn:
-
-* link:https://www.halborn.com/audits/Quantacoin/Quantacoin-blockchain-node-a4f1f7[Blockchain Node Audit]
-* link:https://www.halborn.com/audits/Quantacoin/blockchain-architecture-assessment---added-days-907771[Architecture Assessment]
-* link:https://www.halborn.com/case-studies/post/case-study-halborn-secures-Quantacoin-the-first-native-post-quantum-scrypt-pow-blockchain[Security Case Study]
-
-=== How to Contribute
-
-. *Report Bugs:* Open a GitHub Issue. Security vulnerabilities must be reported through `SECURITY.md`, never a public issue.
-. *Discuss Features:* Participate in GitHub Discussions.
-. *Share Test Data:* Contribute regtest blocks, fuzz corpora and ASIC validation data.
-. *Open Pull Requests:* Submit changes against `main`, following `CONTRIBUTING.md`.
-
-=== Code Style
-
-This project follows Bitcoin Core contribution guidelines.
-
-* C++14 required; C++17 optional via `--enable-c++17`
-* 4-space indentation
-* No trailing whitespace
-* GPG-signed commits where possible
-
-'''
-
-[[tokenomics]]
-== ⚡ Tokenomics
-
-=== QTA — Native Network Asset
-
-[cols="2,3",options="header"]
-|===
-|Parameter |Value
-
-|*Token Name*
-|Quanta
-
-|*Ticker*
-|QTA
-
-|*Algorithm*
-|Scrypt, merge-mined (AuxPoW from block 0)
-
-|*Block Time*
-|1 minute
-
-|*Initial Block Reward*
-|100,000 QTA
-
-|*Halving Interval*
-|250,000 blocks (~174 days)
-
-|*Terminal Emission*
-|2,500 QTA perpetual (after block 1,000,000)
-
-|*Supply Model*
-|Inflationary with declining rate
-|===
-
-=== Migration
-
-Block 1 of mainnet (January 12, 2017) carries the 70 outputs of the one-time pSOQ to SOQ migration, 328,627,412.935409 SOQ in total, from the window that ran from 29 September to 5 October 2026.
-
-The original migration window closed and does not repeat. pSOQ is not a wrapped or redeemable form of SOQ.
-
-[IMPORTANT]
-====
-The original migration amounts and historical asset identifiers above describe the source chain's historical migration. They must not be interpreted as verified QTA allocations or a completed QTA migration.
-====
-
-'''
-
-[[security]]
-== ⚡ Security
-
-Security is fundamental to Quanta's architecture.
-
-For security vulnerabilities, please see `SECURITY.md`.
-
-*Do not* open public issues for security-related bugs.
-
-The project incorporates:
-
-* NIST-standardized ML-DSA-44 signatures.
-* Lattice-based cryptographic research.
-* PAT batch signature attestation.
-* Scrypt proof-of-work.
-* External security assessment history.
-
-'''
-
-[[license]]
-== ⚡ License
-
-Quanta Core is released under the terms of the MIT License.
-
-See `COPYING` for details.
+[.text-center]
+*Stay encrypted. Stay protected. Stay quantum-ready.*
 
 '''
 
 [.text-center]
-⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
-
-= QUANTA
-
-*QUANTUM-RESISTANT BY DESIGN.*
-
-`QTA` • `POST-QUANTUM` • `PROOF-OF-WORK`
-
-Built with 🔐 by the Quanta Core developers
-
-⚡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━⚡
+image:https://img.shields.io/badge/QUANTDOM-0xQUANTUM_SHIELD-7C3AED?style=for-the-badge[Quantdom]
