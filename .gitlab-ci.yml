@@ -21,7 +21,7 @@ bookworm-jdk17:
   image: debian:bookworm-slim
   before_script:
     - apt-get update
-    - apt-get -y install openjdk-15-jdk-headless gradle
+    - apt-get -y install openjdk-29-jdk-headless gradle
   script:
     - gradle --settings-file settings-debian.gradle build publishToMavenLocal installDist --init-script build-scan-agree.gradle --scan --stacktrace
   after_script:
