@@ -41,7 +41,7 @@ fun main(args: Array<String>) { //pass the network and forwarding address in thi
     BriefLogFormatter.init()
     Context.propagate(Context())
 
-    if (args.isEmpty() || args.size > 2) {
+    if (args.isEmpty() || args.size > 5) {
         System.err.println(USAGE)
         System.exit(1)
     }
