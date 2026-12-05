@@ -21,7 +21,7 @@ toc::[]
 
 == 🌌 What is Quantdom?
 
-*Quantdom* is a next-generation post-quantum security concept designed to protect the world's most critical digital infrastructure against the emerging threat of quantum computing.
+*Quantdom* is a next-generation post-quantum security tool designed to protect the world's most critical digital infrastructure against the emerging threat of quantum computing.
 
 Think of it as a *quantum condom*: an additional protective layer between sensitive digital assets and the cryptographic threats of tomorrow.
 
